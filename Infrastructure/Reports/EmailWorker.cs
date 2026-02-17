@@ -1,0 +1,18 @@
+using System;
+using Microsoft.Extensions.Hosting;
+
+//Don't need this
+public class EmailWorker : IHostedService
+{
+    public Task StartAsync(CancellationToken cancellationToken)
+    {
+        Console.WriteLine("Email worker started");
+        return Task.CompletedTask;
+    }
+
+    public Task StopAsync(CancellationToken cancellationToken)
+    {
+        Console.WriteLine("Email worker stopped");
+        return Task.CompletedTask;
+    }
+}
